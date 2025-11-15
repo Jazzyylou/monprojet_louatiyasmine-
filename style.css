@@ -1,0 +1,206 @@
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+  line-height: 1.4;
+  color: #1f2933;
+}
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 20px 40px;
+  margin-left: 320px;
+}
+
+/* Header */
+.page-header h1 {
+  margin: 0;
+  font-size: 2.4rem;
+  line-height: 1.1;
+  color: #006bb3;
+  letter-spacing: -0.03em;
+}
+
+.page-header h1 .light {
+  font-weight: 400;
+  color: #222;
+}
+
+.page-header .intro {
+  margin-top: 14px;
+  font-size: 0.98rem;
+  max-width: 900px;
+}
+
+/* Layout */
+.content {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.left-col {
+  flex: 0 0 50%;
+}
+
+.right-col {
+  flex: 0 0 50%;
+}
+
+/* Panels */
+.panel {
+  background: #f5f7fa;
+  border: 1px solid #d9e2ec;
+  border-radius: 4px;
+  padding: 14px 16px 14px;
+}
+
+.panel.image-only {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.panel h2 {
+  font-size: 1.05rem;
+  margin: 0 0 10px;
+  color: #005b95;
+  text-transform: none;
+}
+
+.panel .panel-body p {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+/* Images */
+.img-wrap {
+  width: 100%;
+  text-align: center;
+}
+
+.img-wrap img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  background: #eaeaea; /* visual placeholder */
+}
+
+.img-wrap.small {
+  max-width: 160px;
+}
+
+.img-wrap.medium {
+  max-width: 250px;
+}
+
+.img-wrap.tiny {
+  max-width: 120px;
+}
+
+.img-caption {
+  font-size: 0.7rem;
+  color: #444;
+  margin-top: 4px;
+  text-align: center;
+}
+
+/* Flex blocks inside panels */
+.flex-block {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.text-block p {
+  margin-bottom: 10px;
+}
+
+.pathway {
+  background: #e4f0ff;
+  border-left: 3px solid #006bb3;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  margin-bottom: 12px;
+}
+
+/* Capillary box */
+.capillary-box {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #d9e2ec;
+  border-radius: 4px;
+  padding: 8px 10px;
+  margin-top: 10px;
+}
+
+/* Body diagram panel tweak */
+.body-diagram {
+  text-align: center;
+}
+
+/* Footer */
+.footer {
+  margin-top: 26px;
+  text-align: right;
+  font-size: 0.75rem;
+  color: #555;
+  letter-spacing: 0.04em;
+}
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;          
+  height: 100vh;          
+  background: #005b95;   
+  color: white;
+  padding: 20px 10px;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.15);
+}
+
+.sidebar h2 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 12px 0;
+}
+
+.sidebar a {
+  color: #f5f7fa;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.sidebar a:hover {
+  color: #ffd700;
+  transition: 1s;
+}
+
+}

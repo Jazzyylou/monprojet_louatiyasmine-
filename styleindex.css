@@ -1,0 +1,77 @@
+*, 
+*::before, 
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style-type: none;
+  text-decoration: none;
+}
+html { font-size: 62.5%; font-family: "Segoe UI", Helvetica, Arial,sans-serif; scroll-behavior: smooth; }
+body { font-size: 2rem; background: #fffcf2; color: #005b95; }
+
+/* ---- Header ---- */
+.logo { font-size: 4rem; font-weight: 700; }
+header {
+  display: flex; justify-content: center; align-items: center;
+  gap: 100rem; height: 10rem; background: #a2d2ff; padding: 0 2rem ;
+}
+
+/* ---- Title / spacing ---- */
+main { display: block; margin: 5rem 0; }
+.title { display: flex; justify-content: center; align-items: center; gap: 1.6rem; margin-bottom: 2rem; }
+.title img { border-radius: 50%; width: 5rem; }
+
+/* ----  cart/avatar ---- */
+.icon-cart img { width: 6rem; border-radius: 50%; }
+.icon-cart img:hover { transition: 1s; cursor: pointer; background-color: #fff; }
+
+/* ---- Social icons  ---- */
+.networks { text-align: center; width: 100%; height: 3rem; margin-bottom: 2rem; }
+.networks a {text-decoration: none;color: #005b95}
+.networks i { font-size: 2.4rem; margin: 0 .6rem; opacity: .85; }
+i:hover { cursor: pointer; transition: 1s; color: #F1FAEE; }
+
+/* ---- Swiper carousel ---- */
+.tranding-slider {
+  width: min(1100px, 95vw);
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+  overflow: visible;                
+}
+
+/* Size the SLIDE itself  */
+.tranding-slider .swiper-slide {
+  width: 45rem;                     
+  height: 42rem;
+  display: flex;                    
+  align-items: center;
+  justify-content: center;
+}
+
+/* Inner wrapper keeps rounded corners & cropping */
+.tranding-slide .tranding-slide-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 2rem;
+  overflow: hidden;
+}
+
+/* Images */
+.tranding-slide .tranding-slide-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* hide default slide shadows from coverflow */
+.swiper-slide-shadow-left,
+.swiper-slide-shadow-right { display: none; }
+
+.swiper-button-next, .swiper-button-prev { color: #669bbc; }
+.swiper-pagination-bullet-active { background: #669bbc; }
+
+
+
+
